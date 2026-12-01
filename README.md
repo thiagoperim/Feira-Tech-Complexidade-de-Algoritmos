@@ -8,7 +8,7 @@ Abra `index.html` diretamente no Chrome ou Edge, inclusive sem internet.
 
 ## Jogar
 
-Clique em **Começar missão**, leia a mensagem e escolha a estratégia correspondente. As modalidades se alternam a cada rodada:
+Clique em **Começar missão**, leia a mensagem e escolha a estratégia correspondente. Você pode escolher diretamente qualquer uma das três modalidades. Ao reiniciar, o jogo sugere uma nova modalidade:
 
 - **Chute Certeiro — Acesso Direto O(1):** 16 códigos e 20 segundos. Resolva a charada para descobrir a posição. Ela só aparece quando o cronômetro começa.
 - **Varredura — Busca Sequencial O(n):** 24 códigos embaralhados e 45 segundos. Uma tentativa incorreta descarta somente o código escolhido.
@@ -16,7 +16,7 @@ Clique em **Começar missão**, leia a mensagem e escolha a estratégia correspo
 
 Clique em um código e em **Confirmar senha**. **Pedir dica** fornece até três dicas estratégicas por rodada; **Ajuda com controles** explica a interface sem consumir dicas. A senha é definida no início da rodada e permanece fixa.
 
-O modo guiado apresenta um tutorial visual dos controles na primeira missão. O cronômetro permanece parado até o jogador terminar a apresentação da lista. **Pular tutorial** dispensa as explicações; **Rever tutorial** inicia outra rodada com a orientação; **Novo visitante** volta às boas-vindas e restaura o tutorial. **Jogar novamente** alterna a modalidade sem repetir a introdução. O modo desafio pula o tutorial inicial.
+O modo guiado apresenta um tutorial visual dos controles na primeira missão. O cronômetro permanece parado até o jogador terminar a apresentação da lista. **Pular tutorial** dispensa as explicações; **Rever tutorial** inicia outra rodada com a orientação; **Novo visitante** volta às boas-vindas e restaura o tutorial. **Jogar novamente** inicia outra rodada sem repetir a introdução, e você pode escolher qualquer modalidade. O modo desafio pula o tutorial inicial.
 
 - **1** escolhe Chute Certeiro; **2** escolhe Dividir ao Meio; **3** escolhe Varredura. Depois da escolha, essas teclas digitam números normalmente.
 - **0–9** digitam a senha; **Backspace** apaga o último dígito; **Enter ou espaço** confirma. Use **Digitar código manualmente** para abrir o teclado virtual.
